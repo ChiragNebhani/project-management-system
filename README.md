@@ -479,7 +479,7 @@ This project is created for technical assessment purposes.
 
 ## 👤 Author
 
-**Software Engineer Candidate**
+**Chirag Nebhani**
 
 - Demonstrates: Full-stack development, system design, clean code practices
 - Tech Stack: Django, GraphQL, React, TypeScript, PostgreSQL, Docker
